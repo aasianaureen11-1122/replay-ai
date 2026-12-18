@@ -1,0 +1,453 @@
+{
+  "i used to sew custom clothes for neighbors for 6 years and taught evening school tuition to kids in my street.": {
+    "input": "I used to sew custom clothes for neighbors for 6 years and taught evening school tuition to kids in my street.",
+    "skills_data": {
+      "summary": "Experienced in custom garment tailoring and neighborhood academic tutoring with strong client communication.",
+      "skills": [
+        { "name": "Custom Garment Sewing", "level": "Advanced", "years": 6, "category": "Craft" },
+        { "name": "Academic Tutoring", "level": "Intermediate", "years": 6, "category": "Teaching" },
+        { "name": "Client Communication", "level": "Intermediate", "years": 6, "category": "Operations" }
+      ]
+    },
+    "opportunities": [
+      {
+        "title": "Online Tutor / Academic Coach",
+        "type": "Online Income",
+        "match_score": 94,
+        "remote_or_local": "Remote / Pakistan-friendly",
+        "demand_level": "High",
+        "estimated_income": "PKR 40,000 - 180,000/month ($8 - $25/hr international)",
+        "why": "Six years of evening tuition translates directly to teaching local or diaspora students online via Zoom or Preply. You can start with zero upfront capital from home."
+      },
+      {
+        "title": "Custom Tailoring & Boutique E-commerce",
+        "type": "Small Business",
+        "match_score": 91,
+        "remote_or_local": "Pakistan-local / Hybrid",
+        "demand_level": "High",
+        "estimated_income": "PKR 50,000 - 250,000/month",
+        "why": "Your 6 years of sewing custom clothes lets you launch an Instagram and WhatsApp Business boutique for stitched orders and alterations. Seasonal Eid and wedding demand makes this fast to monetize."
+      },
+      {
+        "title": "Freelance Fashion & Pattern Designer",
+        "type": "Freelancing",
+        "match_score": 84,
+        "remote_or_local": "Remote (Global)",
+        "demand_level": "Medium-High",
+        "estimated_income": "PKR 70,000 - 220,000/month ($15 - $40/hr)",
+        "why": "Independent apparel brands on Upwork and Fiverr hire specialists who understand garment construction and sizing. Your practical tailoring background gives you real-world accuracy."
+      },
+      {
+        "title": "Social Media Craft Content Creator",
+        "type": "Online Income",
+        "match_score": 78,
+        "remote_or_local": "Online / Global",
+        "demand_level": "High",
+        "estimated_income": "PKR 50,000 - 200,000/month",
+        "why": "Combining teaching patience with stitching expertise is ideal for short sewing tutorials on YouTube Shorts and Instagram Reels. Tutorials attract sponsors and digital pattern buyers."
+      },
+      {
+        "title": "Virtual Assistant for Apparel Brands",
+        "type": "Job",
+        "match_score": 73,
+        "remote_or_local": "Remote (Global)",
+        "demand_level": "High",
+        "estimated_income": "PKR 80,000 - 200,000/month",
+        "why": "Small e-commerce clothing labels value remote assistants who understand sizing, fabrics, and customer care. Your client-handling experience fits smoothly into order support."
+      }
+    ],
+    "selected_opportunity": {
+      "title": "Online Tutor / Academic Coach",
+      "type": "Online Income",
+      "match_score": 94,
+      "remote_or_local": "Remote / Pakistan-friendly",
+      "demand_level": "High",
+      "estimated_income": "PKR 40,000 - 180,000/month ($8 - $25/hr international)",
+      "why": "Six years of evening tuition translates directly to teaching local or diaspora students online via Zoom or Preply. You can start with zero upfront capital from home."
+    },
+    "gap_analysis": {
+      "opportunity_title": "Online Tutor / Academic Coach",
+      "readiness_summary": "You already know how to explain concepts clearly and work with parents. Learning basic video-call and scheduling tools will let you launch within weeks.",
+      "transferable_skills": [
+        { "old_skill": "Academic Tutoring", "how_it_applies": "Directly prepares you to plan lessons, explain topics, and track student progress." },
+        { "old_skill": "Client Communication", "how_it_applies": "Builds trust quickly with parents during trial classes and weekly updates." },
+        { "old_skill": "Custom Garment Sewing", "how_it_applies": "Demonstrates patience, precision, and reliable deadline delivery." }
+      ],
+      "missing_skills": [
+        { "skill": "Zoom & Google Meet Screen Sharing", "priority": "High", "why_needed": "Needed to run interactive virtual classes and share worksheets." },
+        { "skill": "Online Tutor Profile Setup", "priority": "High", "why_needed": "Helps attract paying students on tutoring platforms and WhatsApp groups." },
+        { "skill": "Digital Whiteboard & PDFs", "priority": "Medium", "why_needed": "Keeps online students engaged during problem-solving." }
+      ]
+    },
+    "roadmap": {
+      "opportunity_title": "Online Tutor / Academic Coach",
+      "day_30_milestone": "Have a polished tutor profile, 2 digital lesson packs ready, and your first 3 trial or paid online classes completed.",
+      "weeks": [
+        {
+          "week": 1,
+          "title": "Virtual Classroom Setup",
+          "goal": "Get comfortable teaching on Zoom and Google Meet.",
+          "actions": [
+            "Practice screen sharing and using a digital whiteboard on Google Meet or Zoom.",
+            "Run one 15-minute practice lesson with a family member to test audio and lighting.",
+            "Organize your best past notes into subject folders."
+          ],
+          "free_resources": [
+            "YouTube beginner tutorials on teaching with Zoom and Google Meet",
+            "Free online whiteboard guides (Miro or Canva whiteboard)"
+          ]
+        },
+        {
+          "week": 2,
+          "title": "Digital Lesson Materials",
+          "goal": "Turn your offline tuition notes into clean 45-minute online lessons.",
+          "actions": [
+            "Create 2 simple slide decks or PDF practice sheets.",
+            "Prepare a short 1-page weekly progress report template for parents."
+          ],
+          "free_resources": [
+            "Free Canva education templates for worksheets and slides",
+            "Open educational worksheet libraries for practice problems"
+          ]
+        },
+        {
+          "week": 3,
+          "title": "Profile & Flyer Launch",
+          "goal": "Publish your services locally and on global tutor platforms.",
+          "actions": [
+            "Create a tutor profile on Preply or Superprof highlighting 6 years of experience.",
+            "Design a clean WhatsApp/Facebook flyer listing subjects, grades, and timings."
+          ],
+          "free_resources": [
+            "YouTube guides on writing a high-converting online tutor bio",
+            "DigiSkills.pk free freelancing communication lessons"
+          ]
+        },
+        {
+          "week": 4,
+          "title": "Trial Classes & First Students",
+          "goal": "Convert inquiries into recurring weekly students.",
+          "actions": [
+            "Offer a free 15-minute diagnostic trial session to first inquiries.",
+            "Share your flyer in local community and overseas Pakistani parent groups.",
+            "Request a brief testimonial after each completed week."
+          ],
+          "free_resources": [
+            "Free sample parent-onboarding message templates",
+            "Online educator community Q&A videos on pricing lessons"
+          ]
+        }
+      ]
+    },
+    "pitch": {
+      "headline": "Dedicated Online Academic Tutor with 6 Years Teaching Experience",
+      "resume_summary": "Patient, reliable educator with six years of hands-on experience coaching school students and communicating closely with families. Skilled at breaking down difficult topics into clear, confidence-building steps. Ready to deliver structured, engaging online classes for local and international students.",
+      "elevator_pitch": [
+        "I am an experienced tutor with six years of proven results helping school students master core subjects.",
+        "I turn complex lessons into clear, step-by-step practice sessions tailored to each child's pace.",
+        "I am currently offering structured 1-on-1 online tuition slots for families seeking dependable academic support."
+      ]
+    },
+    "tool_calls_used": ["Online Tutor / Academic Coach", "Custom Tailoring & Boutique E-commerce", "Freelance Fashion & Pattern Designer"]
+  },
+  "i worked as a bank clerk for 10 years handling ledgers, excel spreadsheets, and customer queries before taking a 4-year family break.": {
+    "input": "I worked as a bank clerk for 10 years handling ledgers, Excel spreadsheets, and customer queries before taking a 4-year family break.",
+    "skills_data": {
+      "summary": "Seasoned banking operations professional with a decade of ledger accuracy, spreadsheet reporting, and customer care.",
+      "skills": [
+        { "name": "Ledger & Financial Reconciliation", "level": "Advanced", "years": 10, "category": "Operations" },
+        { "name": "Excel Spreadsheets", "level": "Intermediate", "years": 10, "category": "Digital" },
+        { "name": "Customer Query Handling", "level": "Advanced", "years": 10, "category": "Sales" }
+      ]
+    },
+    "opportunities": [
+      {
+        "title": "Bookkeeping & Accounting Assistant",
+        "type": "Freelancing",
+        "match_score": 95,
+        "remote_or_local": "Remote (Global)",
+        "demand_level": "High",
+        "estimated_income": "PKR 70,000 - 240,000/month",
+        "why": "Ten years of banking ledgers and Excel reconciliation map directly to remote bookkeeping for small businesses. Adding QuickBooks or Xero makes your profile competitive globally."
+      },
+      {
+        "title": "Virtual Assistant (Remote)",
+        "type": "Freelancing",
+        "match_score": 89,
+        "remote_or_local": "Remote (Global)",
+        "demand_level": "High",
+        "estimated_income": "PKR 80,000 - 250,000/month ($6 - $18/hr)",
+        "why": "Your customer service discipline and spreadsheet organization are top traits remote founders look for in back-office assistants. You can start with inbox, billing, and data tracking."
+      },
+      {
+        "title": "Customer Support Specialist (Remote)",
+        "type": "Job",
+        "match_score": 85,
+        "remote_or_local": "Remote / Pakistan-friendly",
+        "demand_level": "High",
+        "estimated_income": "PKR 60,000 - 180,000/month",
+        "why": "FinTechs, e-commerce brands, and remote SaaS teams actively hire calm, experienced customer support specialists. Ten years in banking signals high trustworthiness."
+      },
+      {
+        "title": "Data Entry & Operations Coordinator",
+        "type": "Job",
+        "match_score": 80,
+        "remote_or_local": "Remote / Hybrid",
+        "demand_level": "Medium",
+        "estimated_income": "PKR 45,000 - 120,000/month",
+        "why": "Your accuracy with records and spreadsheets fits operations coordinator roles in logistics, healthcare, and local SMEs. It is a smooth return-to-work path after a career break."
+      },
+      {
+        "title": "SME Bookkeeping & Excel Service",
+        "type": "Small Business",
+        "match_score": 74,
+        "remote_or_local": "Pakistan-local / Hybrid",
+        "demand_level": "Medium-High",
+        "estimated_income": "PKR 60,000 - 160,000/month",
+        "why": "Local Pakistani shop owners and clinics need monthly expense tracking and clean Excel reports. You can serve 4-6 local businesses on flexible part-time retainers."
+      }
+    ],
+    "selected_opportunity": {
+      "title": "Bookkeeping & Accounting Assistant",
+      "type": "Freelancing",
+      "match_score": 95,
+      "remote_or_local": "Remote (Global)",
+      "demand_level": "High",
+      "estimated_income": "PKR 70,000 - 240,000/month",
+      "why": "Ten years of banking ledgers and Excel reconciliation map directly to remote bookkeeping for small businesses. Adding QuickBooks or Xero makes your profile competitive globally."
+    },
+    "gap_analysis": {
+      "opportunity_title": "Bookkeeping & Accounting Assistant",
+      "readiness_summary": "Your 10-year banking foundation gives you stronger accuracy than most beginners. Updating your skills to cloud accounting tools bridges the 4-year break cleanly.",
+      "transferable_skills": [
+        { "old_skill": "Ledger & Financial Reconciliation", "how_it_applies": "Core skill behind balancing client accounts and catching discrepancies." },
+        { "old_skill": "Excel Spreadsheets", "how_it_applies": "Essential for custom financial summaries, budgets, and CSV imports." },
+        { "old_skill": "Customer Query Handling", "how_it_applies": "Helps you communicate clearly and professionally with remote business owners." }
+      ],
+      "missing_skills": [
+        { "skill": "QuickBooks Online / Xero Basics", "priority": "High", "why_needed": "Most remote bookkeeping clients store their books in cloud software." },
+        { "skill": "Freelance Profile & Proposal Writing", "priority": "High", "why_needed": "Required to position your 10-year experience confidently on Upwork/LinkedIn." },
+        { "skill": "Google Sheets & Cloud Drive", "priority": "Medium", "why_needed": "Standard way remote teams collaborate on financial trackers." }
+      ]
+    },
+    "roadmap": {
+      "opportunity_title": "Bookkeeping & Accounting Assistant",
+      "day_30_milestone": "Complete free cloud bookkeeping training, build a clean LinkedIn/Upwork profile, and send 5 tailored remote proposals.",
+      "weeks": [
+        {
+          "week": 1,
+          "title": "Cloud Bookkeeping Refresh",
+          "goal": "Learn QuickBooks Online and Google Sheets basics.",
+          "actions": [
+            "Open a free QuickBooks Online Accountant or Wave trial.",
+            "Practice categorizing sample expenses and reconciling a mock statement.",
+            "Refresh pivot tables and SUMIF formulas in Google Sheets."
+          ],
+          "free_resources": [
+            "QuickBooks Accountant free beginner training modules",
+            "YouTube tutorials on Excel-to-Google-Sheets bookkeeping"
+          ]
+        },
+        {
+          "week": 2,
+          "title": "Sample Portfolio Creation",
+          "goal": "Create anonymized sample deliverables to show clients.",
+          "actions": [
+            "Build 1 clean monthly expense tracker and 1 reconciliation checklist.",
+            "Write a short 1-page summary of how you keep client records audit-ready."
+          ],
+          "free_resources": [
+            "Free Google Sheets bookkeeping templates",
+            "Xero Central free introductory learning articles"
+          ]
+        },
+        {
+          "week": 3,
+          "title": "Returner Profile Setup",
+          "goal": "Frame your 10 years of banking experience confidently online.",
+          "actions": [
+            "Update your LinkedIn and create an Upwork profile focused on bookkeeping support.",
+            "Frame your 4-year break briefly and positively, emphasizing current cloud training."
+          ],
+          "free_resources": [
+            "DigiSkills.pk free freelancing and QuickBooks course tracks",
+            "Upwork Academy free guides on writing a clear freelancer overview"
+          ]
+        },
+        {
+          "week": 4,
+          "title": "Targeted Outreach",
+          "goal": "Apply to remote bookkeeping and financial VA roles.",
+          "actions": [
+            "Submit 5 customized proposals highlighting 10 years of banking precision.",
+            "Reach out to 3 local SMEs or contacts offering part-time Excel/ledger cleanup."
+          ],
+          "free_resources": [
+            "YouTube walkthroughs on writing concise Upwork bookkeeping proposals",
+            "Free cover-letter structure guides for career returners"
+          ]
+        }
+      ]
+    },
+    "pitch": {
+      "headline": "Detail-Oriented Remote Bookkeeper | 10 Years Banking & Ledger Experience",
+      "resume_summary": "Dependable financial operations specialist with 10 years of banking experience managing daily ledgers, Excel reporting, and customer inquiries. Recently refreshed on cloud bookkeeping workflows and Google Sheets collaboration. Brings proven accuracy, confidentiality, and calm problem-solving to remote teams and small businesses.",
+      "elevator_pitch": [
+        "I spent 10 years as a bank clerk managing ledgers, Excel reconciliations, and sensitive customer queries with high accuracy.",
+        "I now pair that proven financial discipline with modern cloud tools like QuickBooks and Google Sheets to keep business books clean.",
+        "I am looking for remote bookkeeping or financial assistant roles where reliability and precision matter from day one."
+      ]
+    },
+    "tool_calls_used": ["Bookkeeping & Accounting Assistant", "Virtual Assistant (Remote)", "Customer Support Specialist (Remote)"]
+  },
+  "i retired after 15 years repairing home electronics, managing spare-parts inventory, and training junior apprentices in my workshop.": {
+    "input": "I retired after 15 years repairing home electronics, managing spare-parts inventory, and training junior apprentices in my workshop.",
+    "skills_data": {
+      "summary": "Veteran electronics technician with 15 years of hands-on repair, spare-parts inventory control, and apprentice mentoring.",
+      "skills": [
+        { "name": "Electronics Diagnostics & Repair", "level": "Advanced", "years": 15, "category": "Tech" },
+        { "name": "Spare-Parts Inventory Control", "level": "Advanced", "years": 15, "category": "Operations" },
+        { "name": "Technical Training & Mentoring", "level": "Advanced", "years": 15, "category": "Teaching" }
+      ]
+    },
+    "opportunities": [
+      {
+        "title": "YouTube & Online DIY Repair Educator",
+        "type": "Online Income",
+        "match_score": 92,
+        "remote_or_local": "Online / Pakistan-friendly",
+        "demand_level": "High",
+        "estimated_income": "PKR 45,000 - 180,000/month",
+        "why": "Practical Urdu and English home-appliance troubleshooting videos get huge repeat viewership. Your 15 years training apprentices makes explaining repairs on camera natural."
+      },
+      {
+        "title": "Home Appliance Consulting & Smart Repair Service",
+        "type": "Small Business",
+        "match_score": 89,
+        "remote_or_local": "Pakistan-local / Flexible",
+        "demand_level": "High",
+        "estimated_income": "PKR 60,000 - 200,000/month",
+        "why": "Instead of full-time shop hours, you can offer appointment-only diagnostics via WhatsApp for neighbors, offices, and solar/inverter setups."
+      },
+      {
+        "title": "Technical / Hardware Support Specialist",
+        "type": "Job",
+        "match_score": 83,
+        "remote_or_local": "Remote / Hybrid",
+        "demand_level": "High",
+        "estimated_income": "PKR 70,000 - 190,000/month",
+        "why": "Electronics brands, solar companies, and appliance distributors need experienced voices to guide customers and junior technicians over phone or chat."
+      },
+      {
+        "title": "E-commerce Parts & Refurbished Goods Seller",
+        "type": "Small Business",
+        "match_score": 79,
+        "remote_or_local": "Pakistan-local / Daraz",
+        "demand_level": "Medium-High",
+        "estimated_income": "PKR 55,000 - 180,000/month",
+        "why": "Your spare-parts sourcing knowledge lets you list hard-to-find tested components and refurbished electronics on Daraz or OLX from home."
+      },
+      {
+        "title": "Data Entry & Inventory Coordinator",
+        "type": "Job",
+        "match_score": 74,
+        "remote_or_local": "Remote / Hybrid",
+        "demand_level": "Medium",
+        "estimated_income": "PKR 50,000 - 130,000/month",
+        "why": "Fifteen years managing workshop stock translates cleanly to part-time inventory auditing and catalog tracking for growing retail stores."
+      }
+    ],
+    "selected_opportunity": {
+      "title": "YouTube & Online DIY Repair Educator",
+      "type": "Online Income",
+      "match_score": 92,
+      "remote_or_local": "Online / Pakistan-friendly",
+      "demand_level": "High",
+      "estimated_income": "PKR 45,000 - 180,000/month",
+      "why": "Practical Urdu and English home-appliance troubleshooting videos get huge repeat viewership. Your 15 years training apprentices makes explaining repairs on camera natural."
+    },
+    "gap_analysis": {
+      "opportunity_title": "YouTube & Online DIY Repair Educator",
+      "readiness_summary": "You already have rare hands-on diagnostic expertise and teaching experience. Learning basic smartphone filming and simple upload workflows is all you need to start.",
+      "transferable_skills": [
+        { "old_skill": "Electronics Diagnostics & Repair", "how_it_applies": "Gives you hundreds of real-world repair topics people search for daily." },
+        { "old_skill": "Technical Training & Mentoring", "how_it_applies": "Helps you explain safety steps and fixes clearly to beginners." },
+        { "old_skill": "Spare-Parts Inventory Control", "how_it_applies": "Lets you recommend exact replacement parts and tools in your guides." }
+      ],
+      "missing_skills": [
+        { "skill": "Smartphone Video & Audio Basics", "priority": "High", "why_needed": "Clear close-ups and steady audio make repair tutorials easy to follow." },
+        { "skill": "Simple Video Trimming", "priority": "Medium", "why_needed": "Helps remove pauses and keep tutorials concise." },
+        { "skill": "YouTube Titles & Thumbnails", "priority": "Medium", "why_needed": "Helps viewers find your exact repair guide when searching." }
+      ]
+    },
+    "roadmap": {
+      "opportunity_title": "YouTube & Online DIY Repair Educator",
+      "day_30_milestone": "Publish your first 4 short troubleshooting guides and establish a weekly tutorial + paid consultation workflow.",
+      "weeks": [
+        {
+          "week": 1,
+          "title": "Topic List & Phone Setup",
+          "goal": "Pick 5 common repair topics and test smartphone filming.",
+          "actions": [
+            "Write down the 5 most frequent home appliance issues you solved.",
+            "Test filming your hands on a well-lit table using a simple phone stand.",
+            "Record a 2-minute practice clip explaining tool safety."
+          ],
+          "free_resources": [
+            "YouTube guides on filming tabletop tutorials with a smartphone",
+            "Free YouTube Studio creator basics tutorials"
+          ]
+        },
+        {
+          "week": 2,
+          "title": "Simple Editing & First Upload",
+          "goal": "Trim and publish your first clear repair video.",
+          "actions": [
+            "Practice cutting pauses in a free mobile editor like CapCut.",
+            "Upload your first troubleshooting guide with a clear step-by-step title."
+          ],
+          "free_resources": [
+            "Free CapCut mobile editing tutorials for beginners",
+            "Free Canva templates for clean YouTube video thumbnails"
+          ]
+        },
+        {
+          "week": 3,
+          "title": "Consistency & Shorts",
+          "goal": "Publish 2 more repair tips and short 60-second diagnostic clips.",
+          "actions": [
+            "Record 2 quick '60-second check before calling a technician' Shorts.",
+            "Add a WhatsApp Business contact line for local paid inspection requests."
+          ],
+          "free_resources": [
+            "YouTube Creator Academy guides on Shorts and searchable titles",
+            "WhatsApp Business free catalog setup walkthroughs"
+          ]
+        },
+        {
+          "week": 4,
+          "title": "Community & Consulting",
+          "goal": "Turn viewer questions into new videos and paid advice.",
+          "actions": [
+            "Answer viewer comments to build trust and pick Week 5 topics.",
+            "Offer paid 20-minute video troubleshooting calls or local diagnostic visits."
+          ],
+          "free_resources": [
+            "Free online guides on building an audience in Urdu and English",
+            "Google Forms free templates for repair consultation requests"
+          ]
+        }
+      ]
+    },
+    "pitch": {
+      "headline": "Veteran Electronics Technician & DIY Repair Educator | 15 Years Experience",
+      "resume_summary": "Hands-on electronics specialist with 15 years of diagnostic repair, spare-parts inventory management, and apprentice training experience. Skilled at turning complex technical faults into clear, safe step-by-step guidance. Available for technical support, DIY repair education, and flexible diagnostic consulting.",
+      "elevator_pitch": [
+        "I bring 15 years of workshop experience diagnosing electronics, managing spare parts, and training junior technicians.",
+        "I now share those practical fixes online through clear video guides and remote troubleshooting support.",
+        "I am available for technical support roles, training content, and appointment-based diagnostic consulting."
+      ]
+    },
+    "tool_calls_used": ["YouTube & Online DIY Repair Educator", "Technical / Hardware Support Specialist", "Data Entry & Inventory Coordinator"]
+  }
+}

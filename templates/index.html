@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RePlay AI — Turn Old Skills into New Opportunities</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="brand-pill">RePlay AI · Multi-Agent Career Companion</div>
+      <h1>Turn Old Skills into New Opportunities</h1>
+      <p class="subtitle">
+        Tell us what you used to do — work, tutoring, homemaking, crafts, or past jobs.
+        Our 5 AI agents map your experience to today's remote and Pakistan-friendly income paths with a 30-day plan.
+      </p>
+    </header>
+
+    <main>
+      <section class="card input-card">
+        <label for="skills-input" class="input-label">Your past skills &amp; experience</label>
+        <textarea
+          id="skills-input"
+          rows="4"
+          placeholder="Example: I used to sew clothes for neighbors for 6 years and teach evening tuition to school kids..."
+        ></textarea>
+
+        <div id="demo-examples" class="demo-row" aria-label="Example profiles"></div>
+
+        <div class="action-row">
+          <button id="replay-btn" class="primary-btn" type="button">
+            Replay my skills
+          </button>
+          <span class="hint-text">Takes ~20–35 seconds across all 5 agents</span>
+        </div>
+
+        <div id="error-banner" class="error-banner hidden" role="alert"></div>
+
+        <div id="loading-state" class="loading-state hidden" aria-live="polite">
+          <div class="spinner" aria-hidden="true"></div>
+          <div class="loading-body">
+            <div class="loading-top-row">
+              <p class="loading-title">Replaying your skills...</p>
+              <span id="loading-counter" class="loading-counter">Step 1 of 5</span>
+            </div>
+            <p id="loading-step" class="loading-step">Agent 1 of 5 running: Extracting your past skills...</p>
+            <div class="progress-track" aria-hidden="true">
+              <div id="progress-fill" class="progress-fill"></div>
+            </div>
+            <p id="retry-status" class="retry-status hidden"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="results" class="results hidden" aria-live="polite">
+        <div id="result-notice" class="result-notice hidden"></div>
+        <article class="card">
+          <div class="section-header">
+            <h2>1. Extracted Skills</h2>
+            <span class="agent-tag">Agent 1 · Skill Extractor</span>
+          </div>
+          <p id="skills-summary" class="summary-text"></p>
+          <div id="skills-grid" class="skills-grid"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-header">
+            <h2>2. Top 5 Modern Opportunities</h2>
+            <span class="agent-tag">Agent 2 · Opportunity Matcher</span>
+          </div>
+          <p id="tool-note" class="tool-note"></p>
+          <div id="opportunities-list" class="opportunities-list"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-header">
+            <h2>3. Skill Bridge &amp; Gap Analysis</h2>
+            <span class="agent-tag">Agent 3 · Gap Analyzer</span>
+          </div>
+          <p id="gap-target-label" class="target-pill"></p>
+          <p id="readiness-summary" class="summary-text"></p>
+          <div class="gap-columns">
+            <div class="gap-box gap-have">
+              <h3>Transferable Skills You Already Have</h3>
+              <ul id="transferable-list"></ul>
+            </div>
+            <div class="gap-box gap-need">
+              <h3>Missing Skills to Learn</h3>
+              <ul id="missing-list"></ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="section-header">
+            <h2>4. 30-Day Action Roadmap</h2>
+            <span class="agent-tag">Agent 4 · Roadmap Planner</span>
+          </div>
+          <div id="day-30-milestone" class="milestone-box"></div>
+          <div id="roadmap-grid" class="roadmap-grid"></div>
+        </article>
+
+        <article class="card">
+          <div class="section-header">
+            <h2>5. Resume Summary &amp; Elevator Pitch</h2>
+            <span class="agent-tag">Agent 5 · Pitch Writer</span>
+          </div>
+          <div class="pitch-header-row">
+            <p id="pitch-headline" class="pitch-headline"></p>
+            <button id="copy-pitch-btn" class="secondary-btn" type="button">Copy pitch</button>
+          </div>
+          <div class="pitch-block">
+            <h3>Resume Summary</h3>
+            <p id="resume-summary"></p>
+          </div>
+          <div class="pitch-block">
+            <h3>3-Line Elevator Pitch</h3>
+            <ol id="elevator-pitch" class="pitch-lines"></ol>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      RePlay AI · Built with Flask &amp; Google Gemini
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

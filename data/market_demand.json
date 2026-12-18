@@ -1,0 +1,162 @@
+[
+  {
+    "role": "Online Tutor / Academic Coach",
+    "keywords": ["tutor", "teacher", "tuition", "teaching", "academic", "coach", "education", "mentor"],
+    "category": "Online Income",
+    "demand_level": "High",
+    "growth_trend": "+22% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Strong demand for O/A Levels, Matric/FSc, spoken English, and teaching Gulf/UK diaspora students.",
+    "typical_income": "PKR 40,000 - 180,000/month ($8 - $25/hr international)"
+  },
+  {
+    "role": "Custom Tailoring & Boutique E-commerce",
+    "keywords": ["sew", "sewing", "tailor", "tailoring", "garment", "stitching", "boutique", "fashion", "alterations", "embroidery"],
+    "category": "Small Business",
+    "demand_level": "High",
+    "growth_trend": "+18% YoY",
+    "remote_friendly": false,
+    "pakistan_relevance": "High year-round demand in Pakistan via Instagram, WhatsApp Business, and Eid/wedding seasonal orders.",
+    "typical_income": "PKR 50,000 - 250,000/month"
+  },
+  {
+    "role": "Freelance Fashion & Pattern Designer",
+    "keywords": ["pattern", "fashion design", "apparel", "tech pack", "garment construction", "cad", "sketch"],
+    "category": "Freelancing",
+    "demand_level": "Medium-High",
+    "growth_trend": "+14% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Export textile hubs (Karachi, Lahore, Faisalabad) plus global Upwork/Fiverr indie clothing brands.",
+    "typical_income": "PKR 70,000 - 220,000/month ($15 - $40/hr)"
+  },
+  {
+    "role": "Virtual Assistant (Remote)",
+    "keywords": ["virtual assistant", "admin", "administration", "scheduling", "email", "office", "secretary", "coordinator"],
+    "category": "Freelancing",
+    "demand_level": "High",
+    "growth_trend": "+25% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Popular remote dollar-earning path on Upwork, Fiverr, and LinkedIn for US/UK small businesses.",
+    "typical_income": "PKR 80,000 - 250,000/month ($6 - $18/hr)"
+  },
+  {
+    "role": "Customer Support Specialist (Remote)",
+    "keywords": ["customer", "support", "client", "service", "call center", "helpdesk", "chat", "crm"],
+    "category": "Job",
+    "demand_level": "High",
+    "growth_trend": "+19% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Strong hiring in remote SaaS/e-commerce support and local BPOs in Lahore, Karachi, Islamabad.",
+    "typical_income": "PKR 60,000 - 180,000/month"
+  },
+  {
+    "role": "E-commerce Store Manager (Shopify / Daraz)",
+    "keywords": ["ecommerce", "e-commerce", "shopify", "daraz", "store", "listing", "inventory", "catalog", "amazon", "etsy"],
+    "category": "Freelancing",
+    "demand_level": "High",
+    "growth_trend": "+27% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Booming local D2C brands on Shopify/Daraz plus global Amazon/Etsy store management clients.",
+    "typical_income": "PKR 75,000 - 260,000/month"
+  },
+  {
+    "role": "Social Media Content Creator & Manager",
+    "keywords": ["social media", "instagram", "tiktok", "youtube", "content", "reels", "video", "marketing", "community"],
+    "category": "Online Income",
+    "demand_level": "High",
+    "growth_trend": "+24% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Every local boutique, clinic, tutor, and food brand in Pakistan needs Reels and WhatsApp/Instagram growth.",
+    "typical_income": "PKR 50,000 - 200,000/month"
+  },
+  {
+    "role": "Bookkeeping & Accounting Assistant",
+    "keywords": ["bookkeeping", "accounting", "accounts", "ledger", "excel", "finance", "billing", "invoice", "quickbooks", "tax"],
+    "category": "Freelancing",
+    "demand_level": "High",
+    "growth_trend": "+16% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "High remote demand for QuickBooks/Xero bookkeeping and local SME financial tracking.",
+    "typical_income": "PKR 70,000 - 240,000/month"
+  },
+  {
+    "role": "Home-Based Cloud Kitchen / Catering",
+    "keywords": ["cook", "cooking", "baking", "food", "kitchen", "catering", "chef", "homemade", "meal"],
+    "category": "Small Business",
+    "demand_level": "High",
+    "growth_trend": "+21% YoY",
+    "remote_friendly": false,
+    "pakistan_relevance": "Strong urban demand in Pakistan via Foodpanda home-chef, Instagram orders, and corporate tiffin plans.",
+    "typical_income": "PKR 45,000 - 200,000/month"
+  },
+  {
+    "role": "EdTech Course & Worksheet Creator",
+    "keywords": ["curriculum", "course", "worksheet", "notes", "lesson", "edtech", "study", "training", "instructional"],
+    "category": "Online Income",
+    "demand_level": "Medium-High",
+    "growth_trend": "+20% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Sell digital study packs locally via WhatsApp/PayFast or globally on TeachersPayTeachers/Gumroad.",
+    "typical_income": "PKR 35,000 - 150,000/month"
+  },
+  {
+    "role": "Craft & Handmade Goods Seller (Instagram / Etsy)",
+    "keywords": ["craft", "handmade", "knitting", "crochet", "art", "painting", "jewelry", "decor", "artisan"],
+    "category": "Small Business",
+    "demand_level": "Medium-High",
+    "growth_trend": "+15% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Growing niche for Pakistani handmade crafts locally and with international shipping.",
+    "typical_income": "PKR 35,000 - 160,000/month"
+  },
+  {
+    "role": "Data Entry & Operations Coordinator",
+    "keywords": ["data", "typing", "spreadsheet", "operations", "clerk", "records", "filing", "logistics", "reporting"],
+    "category": "Job",
+    "demand_level": "Medium",
+    "growth_trend": "+10% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Entry-friendly remote and hybrid roles across logistics, healthcare, and e-commerce teams.",
+    "typical_income": "PKR 45,000 - 120,000/month"
+  },
+  {
+    "role": "Digital Marketing & WhatsApp Commerce Specialist",
+    "keywords": ["sales", "marketing", "ads", "meta", "whatsapp", "shop", "retail", "negotiation", "promotion"],
+    "category": "Job",
+    "demand_level": "High",
+    "growth_trend": "+23% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "High demand from Pakistani retail brands shifting to WhatsApp catalogs and Meta ads.",
+    "typical_income": "PKR 60,000 - 220,000/month"
+  },
+  {
+    "role": "Quality Assurance & Software Support Tester",
+    "keywords": ["testing", "qa", "quality", "inspection", "bug", "detail", "audit", "software", "tech", "support"],
+    "category": "Job",
+    "demand_level": "High",
+    "growth_trend": "+17% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Strong hiring in Pakistani software houses and remote tech startups; accessible via manual QA.",
+    "typical_income": "PKR 70,000 - 240,000/month"
+  },
+  {
+    "role": "Community & Event Operations Manager",
+    "keywords": ["event", "community", "organizing", "hosting", "wedding", "hospitality", "management", "team"],
+    "category": "Small Business",
+    "demand_level": "Medium",
+    "growth_trend": "+13% YoY",
+    "remote_friendly": false,
+    "pakistan_relevance": "Active market for corporate events, educational workshops, and boutique event planning.",
+    "typical_income": "PKR 55,000 - 210,000/month"
+  },
+  {
+    "role": "Freelance Content & Copywriter",
+    "keywords": ["writing", "writer", "copywriting", "blog", "articles", "english", "translation", "editing", "proofreading"],
+    "category": "Freelancing",
+    "demand_level": "Medium-High",
+    "growth_trend": "+15% YoY",
+    "remote_friendly": true,
+    "pakistan_relevance": "Strong remote freelance market for niche blogs, product descriptions, and LinkedIn ghostwriting.",
+    "typical_income": "PKR 60,000 - 200,000/month"
+  }
+]
